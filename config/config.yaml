@@ -1,0 +1,9 @@
+model:
+  name: "gemini-flash-lite-latest"    # or "gemini-2.5-flash" when available to you
+  temperature: 0.4         # controls how random or predictable the Ai response is. k=low(0.4) more focused high (0.9) more creative
+  top_p: 1.0              #controls which words th AI can choose from when generating  response
+  max_output_token: 2048
+
+debugging_app:
+  explanation_language: "en"   # reserve for future (if you want Hindi etc)
+  max_code_chars: 4000         # safety limit for very long code  
